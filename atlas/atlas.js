@@ -77,6 +77,7 @@
     abePL: { txt: 'Abe et al. · Cureus 2026 · CC BY 4.0 (recortada)', url: 'https://doi.org/10.7759/cureus.115622' },
     weiPL: { txt: 'Wei et al. · Front Med 2026 · CC BY 4.0 (recortada)', url: 'https://doi.org/10.3389/fmed.2026.1743489' },
     leeUA: { txt: 'Lee et al. · Diagnostics 2025 · CC BY 4.0 (recortada)', url: 'https://doi.org/10.3390/diagnostics15020233' },
+    karUA: { txt: 'Karpagam RK et al. · Cureus 2024 · CC BY 4.0 (redimensionada)', url: 'https://doi.org/10.7759/cureus.63591' },
     ackahUA: { txt: 'Ackah JA et al. · Arch Gynecol Obstet 2026 · CC BY 4.0 (recortada)', url: 'https://doi.org/10.1007/s00404-026-08503-2' },
     dawes: { txt: 'Dr Laughlin Dawes · Wikimedia Commons · CC BY 3.0', url: 'https://commons.wikimedia.org/wiki/File:Cdh0002.jpg' },
     antil: { txt: 'Antil N, et al. Abdom Radiol 2022;47(9):3318. CC BY 4.0', url: 'https://doi.org/10.1007/s00261-022-03580-8' },
