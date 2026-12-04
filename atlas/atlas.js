@@ -34,6 +34,7 @@
     { href: 'columna-pared-cordon.html', t: { es: 'Columna, pared y cordón', en: 'Spine, wall and cord', pt: 'Coluna, parede e cordão' } },
     { href: 'vacunas-semaforo.html', t: { es: 'Semáforo de vacunas', en: 'Vaccine traffic light', pt: 'Semáforo de vacinas' } },
     { href: 'atrofia-vulvovaginal.html', t: { es: 'Atrofia vulvovaginal', en: 'Vulvovaginal atrophy', pt: 'Atrofia vulvovaginal' } },
+    { href: 'thm-tipo-via-momento.html', t: { es: 'THM: tipo, vía y momento', en: 'MHT: type, route and timing', pt: 'TRH: tipo, via e momento' } },
     { href: 'pelvis-hodge.html', t: { es: 'Pelvis: Hodge y Caldwell-Moloy', en: 'Pelvis: Hodge and Caldwell-Moloy', pt: 'Pelve: Hodge e Caldwell-Moloy' } },
     { href: 'mecanismo-parto.html', t: { es: 'Mecanismo del parto', en: 'Mechanism of labor', pt: 'Mecanismo do parto' } },
     { href: 'cervicometria.html', t: { es: 'Cervicometría', en: 'Cervical length', pt: 'Cervicometria' } },
