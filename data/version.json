@@ -1,10 +1,10 @@
 {
-  "version": "18546b18b11f",
-  "actualizado": "2026-12-03T10:53:08.124Z",
+  "version": "e29a057a0bdc",
+  "actualizado": "2026-12-04T17:36:24.535Z",
   "conteos": {
     "hc": {
       "capitulos": 4,
-      "guias": 212
+      "guias": 214
     },
     "emergencias": {
       "pestanas": 16,
@@ -19,12 +19,12 @@
     }
   },
   "archivos": {
-    "hc-es.json": "ed60e0779eef",
-    "hc-en.json": "925efc96aa6b",
-    "hc-pt.json": "2ff3d123b7cd",
-    "biblio-hc-es.json": "51d4e3aec8a2",
-    "biblio-hc-en.json": "ed7749e731ec",
-    "biblio-hc-pt.json": "ce6bd195635c",
+    "hc-es.json": "2ef9160186b7",
+    "hc-en.json": "812c225f6b35",
+    "hc-pt.json": "b51d25ff281e",
+    "biblio-hc-es.json": "2008ddbc0287",
+    "biblio-hc-en.json": "13758fde5270",
+    "biblio-hc-pt.json": "a534baa2a511",
     "hc.css": "957321724d34",
     "emergencias-es.json": "d5280079c117",
     "emergencias-en.json": "e58d1484027f",
@@ -33,18 +33,18 @@
     "biblio-emergencias-en.json": "965ca5728595",
     "biblio-emergencias-pt.json": "744a781c3b49",
     "emergencias.css": "bbeef078769a",
-    "calculadora-es.json": "06372f54547d",
-    "calculadora-en.json": "90dd87f1bf84",
-    "calculadora-pt.json": "ea67d8792a44",
-    "biblio-calculadora-es.json": "fe2b0a50c6d8",
-    "biblio-calculadora-en.json": "9098aabef7a0",
-    "biblio-calculadora-pt.json": "0e26e2f9a94d",
+    "calculadora-es.json": "b1bcf243df3c",
+    "calculadora-en.json": "a5952ed692ec",
+    "calculadora-pt.json": "ab28ec70fc8d",
+    "biblio-calculadora-es.json": "580d508dc5c9",
+    "biblio-calculadora-en.json": "265113cb0ec2",
+    "biblio-calculadora-pt.json": "1541351cab74",
     "calculadora.css": "2fad2d74e710",
-    "ia/indice-es.json": "bf5e79aebefa",
-    "ia/novedades-es.json": "e550347f0b36",
-    "ia/indice-en.json": "0cc028993185",
-    "ia/novedades-en.json": "e5264b3a88c7",
-    "ia/indice-pt.json": "75bc02fad621",
-    "ia/novedades-pt.json": "20949fa21a55"
+    "ia/indice-es.json": "373082005c38",
+    "ia/novedades-es.json": "5cd2e2988b77",
+    "ia/indice-en.json": "55a059311ad2",
+    "ia/novedades-en.json": "b9595425a040",
+    "ia/indice-pt.json": "a0e220dd638a",
+    "ia/novedades-pt.json": "73336270be68"
   }
 }
