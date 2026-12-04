@@ -40,6 +40,7 @@
     { href: 'cervicometria.html', t: { es: 'Cervicometría', en: 'Cervical length', pt: 'Cervicometria' } },
     { href: 'pop-q-pesarios.html', t: { es: 'POP-Q y pesarios', en: 'POP-Q and pessaries', pt: 'POP-Q e pessários' } },
     { href: 'suelo-pelvico.html', t: { es: 'Suelo pélvico', en: 'Pelvic floor', pt: 'Assoalho pélvico' } },
+    { href: 'doppler-fetal.html', t: { es: 'Doppler fetal: AU, ACM, DV, AO', en: 'Fetal Doppler: UA, MCA, DV, OA', pt: 'Doppler fetal: AU, ACM, DV, AO' } },
     { href: 'doppler-rciu.html', t: { es: 'Doppler RCIU: Barcelona', en: 'FGR Doppler: Barcelona', pt: 'Doppler RCF: Barcelona' } },
     { href: 'bi-rads.html', t: { es: 'BI-RADS', en: 'BI-RADS', pt: 'BI-RADS' } },
     { href: 'colposcopia-bethesda.html', t: { es: 'Colposcopia y Bethesda', en: 'Colposcopy and Bethesda', pt: 'Colposcopia e Bethesda' } },
