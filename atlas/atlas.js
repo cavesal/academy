@@ -60,6 +60,16 @@
 
   /* créditos de imágenes reales (licencias libres con uso comercial) */
   A.CRED = {
+    moroNT: { txt: 'Wolfgang Moroder · Wikimedia Commons · CC BY-SA 3.0 (cropped)', url: 'https://commons.wikimedia.org/wiki/File:Nuchal_translucency_Dr._Wolfgang_Moroder.jpg' },
+    moroEd: { txt: 'Wolfgang Moroder · Wikimedia Commons · CC BY-SA 3.0 (cropped)', url: 'https://commons.wikimedia.org/wiki/File:Nuchal_edema_in_Down_Syndrome_Dr._W._Moroder.jpg' },
+    moroBan: { txt: 'Wolfgang Moroder · Wikimedia Commons · CC BY-SA 3.0 (cropped)', url: 'https://commons.wikimedia.org/wiki/File:Banana_sign_at_16_weeks_Ultrasound_by_Dr._Wolfgang_Moroder.jpg' },
+    moroCer: { txt: 'Wolfgang Moroder · Wikimedia Commons · CC BY-SA 3.0 (cropped)', url: 'https://commons.wikimedia.org/wiki/File:Cervelletto_e_cisterna_magna_ecografia_ad_ultrasuoni_Dr._Wolfgang_Moroder.jpg' },
+    moroHpe: { txt: 'Wolfgang Moroder · Wikimedia Commons · CC BY-SA 3.0 (cropped)', url: 'https://commons.wikimedia.org/wiki/File:Holoprosencephaly_fetus_14_weeks_US_by_Dr._W._Moroder.jpg' },
+    moroSpi: { txt: 'Wolfgang Moroder · Wikimedia Commons · CC BY-SA 3.0 (cropped)', url: 'https://commons.wikimedia.org/wiki/File:Spina_bifida_lombare_sagittale.jpg' },
+    moroNF: { txt: 'Wolfgang Moroder · Wikimedia Commons · CC BY-SA 3.0 (cropped)', url: 'https://commons.wikimedia.org/wiki/File:Nuchal_fold_measurement_on_the_TC_plane_Dr._Moroder.jpg' },
+    moroPla: { txt: 'Wolfgang Moroder · Wikimedia Commons · CC BY-SA 3.0 (cropped)', url: 'https://commons.wikimedia.org/wiki/File:Human_placenta_umbilical_cord_Ultrasound_by_Dr._W._Moroder.jpg' },
+    mimGas: { txt: 'Mme Mim · Wikimedia Commons · CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Gastrochisis_0001.jpg' },
+    dawes: { txt: 'Dr Laughlin Dawes · Wikimedia Commons · CC BY 3.0', url: 'https://commons.wikimedia.org/wiki/File:Cdh0002.jpg' },
     antil: { txt: 'Antil N, et al. Abdom Radiol 2022;47(9):3318. CC BY 4.0', url: 'https://doi.org/10.1007/s00261-022-03580-8' },
     wu: { txt: 'Wu L, Wu Y, et al. J Clin Med 2026;15(17):6717. CC BY 4.0', url: 'https://doi.org/10.3390/jcm15176717' },
     hagg: { txt: 'Mikael Häggström · Wikimedia Commons · CC0', url: '' },
