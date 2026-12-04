@@ -30,7 +30,7 @@
     { href: 'eco-11-14.html', t: { es: 'Ecografía 11–14: TN', en: '11–14 scan: NT', pt: 'Ultrassom 11–14: TN' } },
     { href: 'biometria-fetal.html', t: { es: 'Biometría fetal', en: 'Fetal biometry', pt: 'Biometria fetal' } },
     { href: 'cabeza-cara-fetal.html', t: { es: 'Cabeza y cara fetal', en: 'Fetal head and face', pt: 'Cabeça e face fetal' } },
-    { href: 'corazon-situs.html', t: { es: 'Corazón: situs y 4 cámaras', en: 'Heart: situs and 4 chambers', pt: 'Coração: situs e 4 câmaras' } },
+    { href: 'corazon-situs.html', t: { es: 'Corazón: cortes, cayados y HDC', en: 'Heart: views, arches and CDH', pt: 'Coração: cortes, arcos e HDC' } },
     { href: 'columna-pared-cordon.html', t: { es: 'Columna, pared y cordón', en: 'Spine, wall and cord', pt: 'Coluna, parede e cordão' } },
     { href: 'vacunas-semaforo.html', t: { es: 'Semáforo de vacunas', en: 'Vaccine traffic light', pt: 'Semáforo de vacinas' } },
     { href: 'atrofia-vulvovaginal.html', t: { es: 'Atrofia vulvovaginal', en: 'Vulvovaginal atrophy', pt: 'Atrofia vulvovaginal' } },
