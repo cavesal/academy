@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Doppler obstétrico: simulación didáctica de ondas y estadios de RCIU — Atlas médico · CaVeSal® Academy</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../img/favicon.png">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="atlas.css">
+<style>
+.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.dc{background:var(--mist);border:1px solid var(--line);border-radius:12px;padding:8px 8px 10px}
+.dh{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin:0 2px 6px}
+.dh b{font-size:.86rem;line-height:1.25;color:var(--navy)}
+.bd{flex:none;font-size:.68rem;font-weight:800;border-radius:999px;padding:2px 9px;white-space:nowrap;border:1px solid transparent}
+.bd.n0{background:#e6f4ea;color:#1e6b34;border-color:#bfe3c8}
+.bd.n1{background:#fff4d6;color:#8a5a00;border-color:#f2dc9a}
+.bd.n2{background:#ffe6cf;color:#9a4a00;border-color:#f6c897}
+.bd.n3{background:#fde2e1;color:#a11d1d;border-color:#f3b4b1}
+.bd.n4{background:#f6c9c7;color:#7a0f0f;border-color:#e59a96}
+.bd.nx{background:#eceff1;color:#55687a;border-color:#d5dbe0}
+.dc .eco{margin-top:2px}
+.dn{margin:7px 2px 0;font-size:.78rem;line-height:1.4;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="marca" href="../#/" aria-label="CaVeSal Academy">
+      <img src="../img/icon-192.png" alt="" width="40" height="40">
+      <span class="marca-txt"><strong>CaVeSal<sup>®</sup> Academy</strong><small data-t="atlas">Atlas médico</small></span>
+    </a>
+  </div>
+</header>
+<main class="at" id="main">
+  <div class="at-top">
+    <a class="volver" href="../#/" data-t="volver">← Volver a Academy</a>
+    <div class="idi" role="group" aria-label="Idioma">
+      <button type="button" data-l="es">ES</button><button type="button" data-l="en">EN</button><button type="button" data-l="pt">PT</button>
+    </div>
+  </div>
+  <nav class="nav-at" id="nav-at" aria-label="Láminas"></nav>
+  <span class="eyebrow" data-t="ruta">Obstetricia · Doppler fetal</span>
+  <h1 data-t="tit">Doppler obstétrico: simulación didáctica de ondas y estadios de RCIU</h1>
+  <p class="baj" data-t="baj">Ondas dibujadas (no son trazados reales), ordenadas por vaso. Cada panel indica el hallazgo y, cuando corresponde, el estadio de Medicina Fetal Barcelona 2024.</p>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="dgf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d8892"/><stop offset="1" stop-color="#2b323a"/></linearGradient>
+      <pattern id="dgp" width="3" height="3" patternUnits="userSpaceOnUse"><circle cx="0.7" cy="0.7" r="0.55" fill="#d9e0e6" opacity=".55"/><circle cx="2.2" cy="2.1" r="0.45" fill="#0b0f13" opacity=".5"/></pattern>
+    </defs>
+  </svg>
+  <section class="lam" aria-labelledby="s0h"><h2><span class="tipo">A</span><span id="s0h">Arteria umbilical (AU)</span></h2><div class="dgrid" id="s0g"></div></section>
+  <section class="lam" aria-labelledby="s1h"><h2><span class="tipo">C</span><span id="s1h">Arteria cerebral media (ACM)</span></h2><div class="dgrid" id="s1g"></div></section>
+  <section class="lam" aria-labelledby="s2h"><h2><span class="tipo">D</span><span id="s2h">Ductus venoso (DV)</span></h2><div class="dgrid" id="s2g"></div></section>
+  <section class="lam" aria-labelledby="s3h"><h2><span class="tipo">U</span><span id="s3h">Arteria uterina</span></h2><div class="dgrid" id="s3g"></div></section>
+  <section class="lam" aria-labelledby="s4h"><h2><span class="tipo">T</span><span id="s4h">Del hallazgo al estadio</span></h2><div class="scroll"><table class="tb" id="s4t"></table></div><p class="dn" id="s4n"></p></section>
+  <div class="rot">
+    <p><strong data-t="rotulo">Esquema propio CaVeSal® · Basado en: Medicina Fetal Barcelona, protocolo «Defectos del crecimiento fetal» (22/11/2024); Ciobanu A et al. (FMF), UOG 2019; Gómez O et al., UOG 2008; Gordijn SJ et al., UOG 2016.</strong></p>
+    <p class="nota" data-t="nota">Lámina didáctica con ondas dibujadas (no son trazados reales); no reemplaza la evaluación del ecografista ni el juicio clínico.</p>
+    <ol><li>Medicina Fetal Barcelona (Hospital Clínic, Hospital Sant Joan de Déu, Universitat de Barcelona). Protocolo «Defectos del crecimiento fetal». Actualización 22/11/2024. <a href="https://peru.fetalmedicinebarcelona.org/wp-content/uploads/2024/11/Defectos-del-crecimiento-fetal-22112024.pdf" target="_blank" rel="noopener">PDF</a></li><li>Ciobanu A, Wright A, Syngelaki A, Wright D, Akolekar R, Nicolaides KH. Fetal Medicine Foundation reference ranges for umbilical artery and middle cerebral artery pulsatility index and cerebroplacental ratio. Ultrasound Obstet Gynecol. 2019;53(4):465-472.</li><li>Gómez O, Figueras F, Fernández S, et al. Reference ranges for uterine artery mean pulsatility index at 11–41 weeks of gestation. Ultrasound Obstet Gynecol. 2008;32(2):128-132.</li><li>Gordijn SJ, Beune IM, Thilaganathan B, et al. Consensus definition of fetal growth restriction: a Delphi procedure. Ultrasound Obstet Gynecol. 2016;48(3):333-339. <a href="https://doi.org/10.1002/uog.15884" target="_blank" rel="noopener">doi:10.1002/uog.15884</a></li></ol>
+  </div>
+</main>
+<script src="atlas.js"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.Atlas;
+  function $(s) { return document.querySelector(s); }
+  var COM = {
+    es: { atlas: 'Atlas médico', volver: '← Volver a Academy' },
+    en: { atlas: 'Medical atlas', volver: '← Back to Academy' },
+    pt: { atlas: 'Atlas médico', volver: '← Voltar ao Academy' }
+  };
+  function U(UI) { ['es', 'en', 'pt'].forEach(function (l) { for (var k in COM[l]) if (!(k in UI[l])) UI[l][k] = COM[l][k]; }); return A.textos(UI); }
+
+  /* ---------- generador de ondas (envolventes dibujadas) ---------- */
+  function gs(t, m, w) { var d = (t - m) / w; return Math.exp(-d * d / 2); }
+  function art(t, p) { /* un ciclo, t en [0,1): ascenso rápido, descenso exponencial hasta la velocidad telediastólica */
+    var tp = p.tp || 0.13, y;
+    if (t < tp) { var u = t / tp; y = Math.sin(u * Math.PI / 2); y = y * y * (3 - 2 * y) * 0.5 + y * 0.5; }
+    else {
+      var v = (t - tp) / (1 - tp), k = p.k, d = (Math.exp(-k * v) - Math.exp(-k)) / (1 - Math.exp(-k));
+      y = p.edv + (1 - p.edv) * d;
+      if (p.edv <= 0.001 && p.edv > -0.001) y = Math.max(0, y);
+      if (p.edv < -0.001) { var sm = smooth(v, 0.06, 0.3); y = d * (1 - sm) + p.edv * sm * Math.pow(Math.sin(Math.PI * Math.min(1, 0.08 + v * 0.92)), 0.6); }
+    }
+    if (p.notch) { y -= p.notch.d * gs(t, p.notch.t, p.notch.w); y += (p.notch.b || 0) * gs(t, p.notch.t + 0.13, 0.07); }
+    if (p.dic) y += p.dic.h * gs(t, p.dic.t, 0.035);
+    return y;
+  }
+  function smooth(x, a, b) { var u = Math.min(1, Math.max(0, (x - a) / (b - a))); return u * u * (3 - 2 * u); }
+  function dv(t, p) { /* onda trifásica periódica: S, D y onda a */
+    var y = 0, k;
+    for (k = -1; k <= 1; k++) { var x = t - k; y += 0.62 * gs(x, 0.10, 0.055) + 0.50 * gs(x, 0.37, 0.07) - p.a * gs(x, 0.70, 0.045); }
+    return y + 0.16;
+  }
+  function path(spec, W0, W1, base, unit, cycles) {
+    var N = 120, X0 = W0, X1 = W1, cw = (X1 - X0) / cycles, pts = [], c, i;
+    for (c = 0; c < cycles; c++) {
+      var j = (1 + 0.035 * Math.sin(c * 2.1 + 0.6)), p = spec.cyc ? spec.cyc[c % spec.cyc.length] : spec.p;
+      for (i = 0; i < N; i++) {
+        var t = i / N, y = spec.fn === 'dv' ? dv(t, p) : art(t, p);
+        pts.push([X0 + c * cw + t * cw, base - y * unit * (y > 0 ? j : 1)]);
+      }
+    }
+    pts.push([X1, pts[pts.length - 1][1]]);
+    return pts;
+  }
+  function f1(n) { return n.toFixed(1); }
+  function svg(spec, lbl) {
+    var W0 = 26, W1 = 346, base = 112, unit = 76, cycles = spec.cycles || 4, pts = path(spec, W0, W1, base, unit, cycles);
+    var line = 'M' + pts.map(function (q) { return f1(q[0]) + ' ' + f1(q[1]); }).join(' L');
+    var fill = 'M' + f1(W0) + ' ' + base + ' L' + pts.map(function (q) { return f1(q[0]) + ' ' + f1(q[1]); }).join(' L') + ' L' + f1(W1) + ' ' + base + ' Z';
+    var cw = (W1 - W0) / cycles, o = '<svg class="eco" viewBox="0 0 360 160" role="img" aria-label="' + A.esc(spec.al) + '">';
+    o += '<rect width="360" height="160" rx="12" fill="#11161b"/>';
+    o += '<line x1="22" y1="' + base + '" x2="348" y2="' + base + '" stroke="#8b98a5" stroke-width="1" stroke-dasharray="3 3"/>';
+    o += '<text x="8" y="' + (base + 3) + '" fill="#8b98a5" font-size="9" font-weight="800">0</text>';
+    o += '<path d="' + fill + '" fill="url(#dgf)" opacity=".9"/><path d="' + fill + '" fill="url(#dgp)" opacity=".55"/>';
+    o += '<path d="' + line + '" fill="none" stroke="#e8edf1" stroke-width="1.8" stroke-linejoin="round"/>';
+    (spec.marks || []).forEach(function (m) {
+      var x = W0 + (m[0]) * cw, y = base - m[1] * unit, txt = m[2] === '@' ? lbl : m[2];
+      o += '<text x="' + f1(x) + '" y="' + f1(y + (m[3] || -5)) + '" fill="#ffd166" font-size="10" font-weight="800" text-anchor="middle">' + A.esc(txt) + '</text>';
+    });
+    return o + '</svg>';
+  }
+
+  /* ---------- paneles ---------- */
+  var SA = { fn: 'art' };
+  var AU = {
+    n:   { al: 'AU', p: { edv: 0.36, k: 2.4 }, marks: [[0.13, 1, 'S'], [0.97, 0.36, 'D', -6]] },
+    hi:  { al: 'AU', p: { edv: 0.12, k: 3.2 }, marks: [[0.13, 1, 'S'], [0.97, 0.12, 'D', -6]] },
+    lt:  { al: 'AU', p: { edv: 0.27, k: 2.9 }, marks: [[0.13, 1, 'S'], [0.97, 0.27, 'D', -6]] },
+    ae:  { al: 'AU', p: { edv: 0, k: 7.5 }, marks: [[0.13, 1, 'S']] },
+    int: { al: 'AU', cyc: [{ edv: 0, k: 7.5 }, { edv: 0, k: 7.5 }, { edv: 0, k: 7.5 }, { edv: -0.3, k: 4.2 }], marks: [[0.13, 1, 'S']] },
+    re:  { al: 'AU', p: { edv: -0.3, k: 4.2 }, marks: [[0.13, 1, 'S']] }
+  };
+  var MCA = {
+    n: { al: 'ACM', p: { edv: 0.2, k: 3.3, tp: 0.15 }, marks: [[0.15, 1, 'S'], [0.97, 0.2, 'D', -6]] },
+    lo: { al: 'ACM', p: { edv: 0.58, k: 1.7, tp: 0.19 }, marks: [[0.19, 1, 'S'], [0.97, 0.58, 'D', -6]] }
+  };
+  var DVS = {
+    n: { fn: 'dv', al: 'DV', p: { a: 0.06 }, marks: [[0.10, 0.78, 'S'], [0.37, 0.66, 'D'], [0.72, 0.1, 'a', 14]] },
+    r: { fn: 'dv', al: 'DV', p: { a: 0.62 }, marks: [[0.10, 0.78, 'S'], [0.37, 0.66, 'D'], [0.72, -0.46, 'a', 14]] }
+  };
+  var UT = {
+    n: { al: 'UtA', cycles: 3, p: { edv: 0.46, k: 2.1, tp: 0.16 }, marks: [[0.16, 1, 'S'], [0.97, 0.46, 'D', -6]] },
+    hi: { al: 'UtA', cycles: 3, p: { edv: 0.1, k: 4.2, tp: 0.15 }, marks: [[0.15, 1, 'S'], [0.97, 0.1, 'D', -6]] },
+    nt: { al: 'UtA', cycles: 3, p: { edv: 0.2, k: 3.6, tp: 0.15, notch: { t: 0.33, d: 0.24, w: 0.045, b: 0.16 } }, marks: [[0.15, 1, 'S'], [0.33, 0.28, '@', 17]] }
+  };
+
+  var UI = {
+    es: {
+      ruta: 'Obstetricia · Doppler fetal',
+      tit: 'Doppler obstétrico: simulación didáctica de ondas y estadios de RCIU',
+      baj: 'Ondas dibujadas (no son trazados reales), ordenadas por vaso. Cada panel indica el hallazgo y, cuando corresponde, el estadio de Medicina Fetal Barcelona 2024.',
+      rotulo: 'Esquema propio CaVeSal® · Basado en: Medicina Fetal Barcelona, protocolo «Defectos del crecimiento fetal» (22/11/2024); Ciobanu A et al. (FMF), UOG 2019; Gómez O et al., UOG 2008; Gordijn SJ et al., UOG 2016.',
+      nota: 'Lámina didáctica con ondas dibujadas (no son trazados reales); no reemplaza la evaluación del ecografista ni el juicio clínico.',
+      sec: ['Arteria umbilical (AU)', 'Arteria cerebral media (ACM)', 'Ductus venoso (DV)', 'Arteria uterina', 'Del hallazgo al estadio'],
+      inc: 'incisura',
+      pan: [
+        ['AU normal', 'Normal', 'n0', 'Flujo diastólico continuo y bien visible durante todo el ciclo.'],
+        ['AU · IP elevado, diástole presente', 'Estadio I', 'n1', 'IP de la AU >p95: la velocidad telediastólica baja, pero la diástole sigue presente.'],
+        ['AU · normal-alta (típica del RCIU de inicio tardío)', 'Sin estadio por sí sola', 'nx', 'IP de la AU dentro de lo normal, en el límite alto (sístole alta, diástole baja). Lo patológico es la ACM o el ICP <p5 (estadio I).'],
+        ['AU · diástole ausente', 'Estadio II', 'n2', 'Sin flujo diastólico en >50 % de los ciclos, en ambas arterias, en 2 exploraciones separadas >12 h.'],
+        ['AU · diástole ausente con reversa intermitente', 'Estadio II → III', 'n3', 'Diástole ausente con reversa en algunos ciclos: seguimiento estricto; la reversa sostenida es estadio III.'],
+        ['AU · diástole reversa', 'Estadio III', 'n3', 'Flujo diastólico por debajo de la línea de base. Cesárea electiva desde las 30 sem.'],
+        ['ACM · patrón normal', 'Normal', 'n0', 'Alta resistencia: sístole marcada y diástole baja. IP de la ACM normal.'],
+        ['ACM · IP bajo (vasodilatación)', 'Estadio I', 'n1', 'IP de la ACM <p5 (redistribución). Con la AU normal-alta, el ICP baja: es el hallazgo central del RCIU tardío.'],
+        ['DV · onda a positiva', 'Normal', 'n0', 'Onda trifásica: S, D y onda a con flujo anterógrado.'],
+        ['DV · onda a reversa', 'Estadio IV', 'n4', 'Flujo reverso en la onda a. Cesárea electiva desde las 26 sem. (Con IP >p95, sin flujo diastólico o pulsaciones dícrotas persistentes: estadio III.)'],
+        ['Uterina · normal', 'Normal', 'n0', 'Baja resistencia, flujo diastólico amplio y sin incisura.'],
+        ['Uterina · resistencia alta', 'Estadio I', 'n1', 'IP medio de uterinas >p95: diástole baja.'],
+        ['Uterina · incisura protodiastólica', 'Sin estadio propio', 'nx', 'La incisura acompaña a la resistencia alta; se informa junto con el IP medio.']
+      ],
+      th: ['Estadio', 'Hallazgo Doppler', 'Paneles de esta lámina'],
+      tr: [
+        ['PEG', 'PFE entre p3 y p10 con Doppler normal.', 'AU normal · ACM normal'],
+        ['I', 'PFE <p3, ICP <p5, IP de la ACM <p5, IP de la AU >p95 o IP medio de uterinas >p95.', 'AU IP elevado · ACM IP bajo · uterina resistencia alta'],
+        ['II', 'AU sin flujo diastólico (>50 % de los ciclos, ambas arterias, 2 exploraciones >12 h).', 'AU diástole ausente'],
+        ['III', 'AU con flujo diastólico reverso, o ductus alterado (IP >p95, sin flujo diastólico o pulsaciones dícrotas persistentes).', 'AU diástole reversa'],
+        ['IV', 'Ductus con flujo reverso, o RCTG patológico.', 'DV onda a reversa']
+      ],
+      trc: ['cv', 'ca', 'ca', 'cr', 'cr'],
+      tn: 'Control, edad de finalización y vía de parto de cada estadio: ver «Doppler RCIU: Barcelona». El RCIU de inicio tardío suele clasificarse en estadio I por el ICP o la ACM <p5, con la AU normal.'
+    },
+    en: {
+      ruta: 'Obstetrics · Fetal Doppler',
+      tit: 'Obstetric Doppler: didactic simulation of waveforms and FGR stages',
+      baj: 'Drawn waveforms (not real tracings), arranged by vessel. Each panel gives the finding and, when applicable, the Medicina Fetal Barcelona 2024 stage.',
+      rotulo: 'CaVeSal® proprietary drawing · Based on: Medicina Fetal Barcelona, protocol “Fetal growth disorders” (22/11/2024); Ciobanu A et al. (FMF), UOG 2019; Gómez O et al., UOG 2008; Gordijn SJ et al., UOG 2016.',
+      nota: 'Didactic plate with drawn waveforms (not real tracings); it does not replace the sonographer’s assessment or clinical judgment.',
+      sec: ['Umbilical artery (UA)', 'Middle cerebral artery (MCA)', 'Ductus venosus (DV)', 'Uterine artery', 'From finding to stage'],
+      inc: 'notch',
+      pan: [
+        ['UA normal', 'Normal', 'n0', 'Continuous, clearly visible diastolic flow throughout the cycle.'],
+        ['UA · raised PI, diastole present', 'Stage I', 'n1', 'UA PI >p95: end-diastolic velocity falls, but diastolic flow is still present.'],
+        ['UA · high-normal (typical of late-onset FGR)', 'No stage by itself', 'nx', 'UA PI within normal limits, at the upper end (high systole, low diastole). The abnormal finding is the MCA or CPR <p5 (stage I).'],
+        ['UA · absent end-diastolic flow', 'Stage II', 'n2', 'No diastolic flow in >50% of cycles, in both arteries, on 2 examinations >12 h apart.'],
+        ['UA · absent diastole with intermittent reversal', 'Stage II → III', 'n3', 'Absent diastole with reversal in some cycles: close follow-up; sustained reversal is stage III.'],
+        ['UA · reversed end-diastolic flow', 'Stage III', 'n3', 'Diastolic flow below the baseline. Elective cesarean from 30 wk.'],
+        ['MCA · normal pattern', 'Normal', 'n0', 'High resistance: marked systole and low diastole. Normal MCA PI.'],
+        ['MCA · low PI (vasodilation)', 'Stage I', 'n1', 'MCA PI <p5 (redistribution). With a high-normal UA, the CPR falls: the central finding of late-onset FGR.'],
+        ['DV · positive a-wave', 'Normal', 'n0', 'Triphasic wave: S, D and a-wave with forward flow.'],
+        ['DV · reversed a-wave', 'Stage IV', 'n4', 'Reversed flow in the a-wave. Elective cesarean from 26 wk. (With PI >p95, absent diastolic flow or persistent dicrotic pulsations: stage III.)'],
+        ['Uterine · normal', 'Normal', 'n0', 'Low resistance, wide diastolic flow and no notch.'],
+        ['Uterine · high resistance', 'Stage I', 'n1', 'Mean uterine PI >p95: low diastole.'],
+        ['Uterine · early-diastolic notch', 'No stage of its own', 'nx', 'The notch accompanies high resistance; report it together with the mean PI.']
+      ],
+      th: ['Stage', 'Doppler finding', 'Panels in this plate'],
+      tr: [
+        ['SGA', 'EFW between p3 and p10 with normal Doppler.', 'UA normal · MCA normal'],
+        ['I', 'EFW <p3, CPR <p5, MCA PI <p5, UA PI >p95 or mean uterine PI >p95.', 'UA raised PI · MCA low PI · uterine high resistance'],
+        ['II', 'UA absent end-diastolic flow (>50% of cycles, both arteries, 2 examinations >12 h).', 'UA absent diastole'],
+        ['III', 'UA reversed end-diastolic flow, or abnormal ductus (PI >p95, absent diastolic flow or persistent dicrotic pulsations).', 'UA reversed diastole'],
+        ['IV', 'Reversed ductus venosus flow, or pathological CTG.', 'DV reversed a-wave']
+      ],
+      trc: ['cv', 'ca', 'ca', 'cr', 'cr'],
+      tn: 'Follow-up, delivery age and route for each stage: see “FGR Doppler: Barcelona”. Late-onset FGR is usually stage I by CPR or MCA <p5, with a normal UA.'
+    },
+    pt: {
+      ruta: 'Obstetrícia · Doppler fetal',
+      tit: 'Doppler obstétrico: simulação didática de ondas e estádios de RCF',
+      baj: 'Ondas desenhadas (não são traçados reais), organizadas por vaso. Cada painel indica o achado e, quando cabível, o estádio da Medicina Fetal Barcelona 2024.',
+      rotulo: 'Esquema próprio CaVeSal® · Baseado em: Medicina Fetal Barcelona, protocolo «Defeitos do crescimento fetal» (22/11/2024); Ciobanu A et al. (FMF), UOG 2019; Gómez O et al., UOG 2008; Gordijn SJ et al., UOG 2016.',
+      nota: 'Lâmina didática com ondas desenhadas (não são traçados reais); não substitui a avaliação do ultrassonografista nem o julgamento clínico.',
+      sec: ['Artéria umbilical (AU)', 'Artéria cerebral média (ACM)', 'Ducto venoso (DV)', 'Artéria uterina', 'Do achado ao estádio'],
+      inc: 'incisura',
+      pan: [
+        ['AU normal', 'Normal', 'n0', 'Fluxo diastólico contínuo e bem visível durante todo o ciclo.'],
+        ['AU · IP elevado, diástole presente', 'Estádio I', 'n1', 'IP da AU >p95: a velocidade telediastólica cai, mas a diástole segue presente.'],
+        ['AU · normal-alta (típica da RCF de início tardio)', 'Sem estádio isoladamente', 'nx', 'IP da AU dentro do normal, no limite alto (sístole alta, diástole baixa). O patológico é a ACM ou a RCP <p5 (estádio I).'],
+        ['AU · diástole ausente', 'Estádio II', 'n2', 'Sem fluxo diastólico em >50 % dos ciclos, em ambas as artérias, em 2 exames separados por >12 h.'],
+        ['AU · diástole ausente com reversão intermitente', 'Estádio II → III', 'n3', 'Diástole ausente com reversão em alguns ciclos: seguimento rigoroso; a reversão sustentada é estádio III.'],
+        ['AU · diástole reversa', 'Estádio III', 'n3', 'Fluxo diastólico abaixo da linha de base. Cesárea eletiva a partir das 30 sem.'],
+        ['ACM · padrão normal', 'Normal', 'n0', 'Alta resistência: sístole marcada e diástole baixa. IP da ACM normal.'],
+        ['ACM · IP baixo (vasodilatação)', 'Estádio I', 'n1', 'IP da ACM <p5 (redistribuição). Com a AU normal-alta, a RCP cai: é o achado central da RCF tardia.'],
+        ['DV · onda a positiva', 'Normal', 'n0', 'Onda trifásica: S, D e onda a com fluxo anterógrado.'],
+        ['DV · onda a reversa', 'Estádio IV', 'n4', 'Fluxo reverso na onda a. Cesárea eletiva a partir das 26 sem. (Com IP >p95, sem fluxo diastólico ou pulsações dícrotas persistentes: estádio III.)'],
+        ['Uterina · normal', 'Normal', 'n0', 'Baixa resistência, fluxo diastólico amplo e sem incisura.'],
+        ['Uterina · resistência alta', 'Estádio I', 'n1', 'IP médio das uterinas >p95: diástole baixa.'],
+        ['Uterina · incisura protodiastólica', 'Sem estádio próprio', 'nx', 'A incisura acompanha a resistência alta; informa-se junto com o IP médio.']
+      ],
+      th: ['Estádio', 'Achado ao Doppler', 'Painéis desta lâmina'],
+      tr: [
+        ['PIG', 'PFE entre p3 e p10 com Doppler normal.', 'AU normal · ACM normal'],
+        ['I', 'PFE <p3, RCP <p5, IP da ACM <p5, IP da AU >p95 ou IP médio das uterinas >p95.', 'AU IP elevado · ACM IP baixo · uterina resistência alta'],
+        ['II', 'AU sem fluxo diastólico (>50 % dos ciclos, ambas as artérias, 2 exames >12 h).', 'AU diástole ausente'],
+        ['III', 'AU com fluxo diastólico reverso, ou ducto alterado (IP >p95, sem fluxo diastólico ou pulsações dícrotas persistentes).', 'AU diástole reversa'],
+        ['IV', 'Ducto com fluxo reverso, ou CTG patológica.', 'DV onda a reversa']
+      ],
+      trc: ['cv', 'ca', 'ca', 'cr', 'cr'],
+      tn: 'Controle, idade de interrupção e via de parto de cada estádio: ver «Doppler RCF: Barcelona». A RCF de início tardio costuma ser estádio I pela RCP ou ACM <p5, com a AU normal.'
+    }
+  };
+  var ORDER = [[AU.n, AU.hi, AU.lt, AU.ae, AU.int, AU.re], [MCA.n, MCA.lo], [DVS.n, DVS.r], [UT.n, UT.hi, UT.nt]];
+
+  function pintar() {
+    var u = U(UI), l = A.lang, L = UI[l], k = 0;
+    A.nav($('#nav-at'), 'doppler-simulacion.html');
+    ORDER.forEach(function (grp, gi) {
+      document.getElementById('s' + gi + 'h').textContent = L.sec[gi];
+      document.getElementById('s' + gi + 'g').innerHTML = grp.map(function (spec) {
+        var p = L.pan[k++];
+        spec.al = p[0];
+        return '<div class="dc"><div class="dh"><b>' + A.esc(p[0]) + '</b><span class="bd ' + p[2] + '">' + A.esc(p[1]) + '</span></div>' + svg(spec, L.inc) + '<p class="dn">' + A.esc(p[3]) + '</p></div>';
+      }).join('');
+    });
+    document.getElementById('s4h').textContent = L.sec[4];
+    $('#s4t').innerHTML = '<thead><tr>' + L.th.map(function (h) { return '<th>' + A.esc(h) + '</th>'; }).join('') + '</tr></thead><tbody>' + L.tr.map(function (r, i) {
+      return '<tr><th>' + A.esc(r[0]) + '</th><td class="' + L.trc[i] + '">' + A.esc(r[1]) + '</td><td>' + A.esc(r[2]) + '</td></tr>';
+    }).join('') + '</tbody>';
+    $('#s4n').innerHTML = A.esc(L.tn) + ' <a href="doppler-rciu.html">→</a>';
+  }
+  document.addEventListener('click', function (ev) {
+    var b = ev.target.closest('[data-l]'); if (!b) return;
+    A.setLang(b.dataset.l); pintar();
+  });
+  pintar();
+})();
+</script>
+</body>
+</html>
