@@ -77,6 +77,7 @@
     mimGas: { txt: 'Mme Mim · Wikimedia Commons · CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Gastrochisis_0001.jpg' },
     nairUA: { txt: 'Nair AK et al. · Cureus 2026 · CC BY 4.0 (recortada)', url: 'https://doi.org/10.7759/cureus.113984' },
     oforiUA: { txt: 'Ofori et al. · Cureus 2026 · CC BY 4.0', url: 'https://doi.org/10.7759/cureus.110982' },
+    srisuHF: { txt: 'Srisupundit K, Luewan S, Tongsong T · Diagnostics 2023 · CC BY 4.0 (recortada)', url: 'https://doi.org/10.3390/diagnostics13040779' },
     saACM: { txt: 'Sá MI, Illa M, Guedes-Martins L · Diagnostics 2026 · CC BY 4.0', url: 'https://doi.org/10.3390/diagnostics16020214' },
     ochiengACM: { txt: 'Ochieng et al. · Pan Afr Med J 2026 · CC BY 4.0 (recortada)', url: 'https://doi.org/10.11604/pamj.2026.53.167.51257' },
     aktasDV: { txt: 'Ankara Aktas et al. · Diagnostics 2026 · CC BY 4.0 (recortada)', url: 'https://doi.org/10.3390/diagnostics16101488' },
