@@ -44,6 +44,7 @@
     { href: 'suelo-pelvico.html', t: { es: 'Suelo pélvico', en: 'Pelvic floor', pt: 'Assoalho pélvico' } },
     { href: 'doppler-fetal.html', t: { es: 'Doppler fetal: AU, ACM, DV, AO', en: 'Fetal Doppler: UA, MCA, DV, OA', pt: 'Doppler fetal: AU, ACM, DV, AO' } },
     { href: 'doppler-rciu.html', t: { es: 'Doppler RCIU: Barcelona', en: 'FGR Doppler: Barcelona', pt: 'Doppler RCF: Barcelona' } },
+    { href: 'doppler-rciu-conducta.html', t: { es: 'RCIU precoz y tardía: conducta', en: 'Early and late FGR: management', pt: 'RCF precoce e tardia: conduta' } },
     { href: 'bi-rads.html', t: { es: 'BI-RADS', en: 'BI-RADS', pt: 'BI-RADS' } },
     { href: 'colposcopia-bethesda.html', t: { es: 'Colposcopia y Bethesda', en: 'Colposcopy and Bethesda', pt: 'Colposcopia e Bethesda' } },
     { href: 'endometriosis-idea-enzian.html', t: { es: 'Endometriosis: IDEA y #Enzian', en: 'Endometriosis: IDEA and #Enzian', pt: 'Endometriose: IDEA e #Enzian' } },
