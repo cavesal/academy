@@ -1,6 +1,6 @@
 {
-  "version": "cdc71132b6b1",
-  "actualizado": "2026-12-06T17:35:50.000Z",
+  "version": "4ae8ee771921",
+  "actualizado": "2026-12-07T22:21:35.422Z",
   "conteos": {
     "hc": {
       "capitulos": 4,
@@ -41,10 +41,7 @@
     "biblio-calculadora-pt.json": "d226dece9899",
     "calculadora.css": "2fad2d74e710",
     "ia/indice-es.json": "9550956bcce9",
-    "ia/novedades-es.json": "1734ef50cb70",
     "ia/indice-en.json": "834ce0d02d0d",
-    "ia/novedades-en.json": "1abda119d409",
-    "ia/indice-pt.json": "e5bd7a50f91e",
-    "ia/novedades-pt.json": "aa10ac621794"
+    "ia/indice-pt.json": "e5bd7a50f91e"
   }
 }
