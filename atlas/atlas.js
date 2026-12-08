@@ -51,7 +51,15 @@
     { href: 'endometriosis-idea-enzian.html', t: { es: 'Endometriosis: IDEA y #Enzian', en: 'Endometriosis: IDEA and #Enzian', pt: 'Endometriose: IDEA e #Enzian' } },
     { href: 'straw-10.html', t: { es: 'STRAW+10', en: 'STRAW+10', pt: 'STRAW+10' } },
     { href: 'amsel-nugent.html', t: { es: 'Amsel y Nugent', en: 'Amsel and Nugent', pt: 'Amsel e Nugent' } },
-    { href: 'elegibilidad-anticonceptiva.html', t: { es: 'Elegibilidad anticonceptiva', en: 'Contraceptive eligibility', pt: 'Elegibilidade anticoncepcional' } }
+    { href: 'elegibilidad-anticonceptiva.html', t: { es: 'Elegibilidad anticonceptiva', en: 'Contraceptive eligibility', pt: 'Elegibilidade anticoncepcional' } },
+    { href: 'apgar-neonatal.html', t: { es: 'Puntaje de Apgar', en: 'Apgar score', pt: 'Escore de Apgar' } },
+    { href: 'capurro-neonatal.html', t: { es: 'Capurro somático (con dibujos)', en: 'Somatic Capurro (with drawings)', pt: 'Capurro somático (com desenhos)' } },
+    { href: 'ballard-neonatal.html', t: { es: 'New Ballard', en: 'New Ballard', pt: 'New Ballard' } },
+    { href: 'ortolani-barlow.html', t: { es: 'Ortolani y Barlow', en: 'Ortolani and Barlow', pt: 'Ortolani e Barlow' } },
+    { href: 'malformaciones-miembros.html', t: { es: 'Malformaciones de miembros', en: 'Limb malformations', pt: 'Malformações de membros' } },
+    { href: 'ictericia-visual.html', t: { es: 'Ictericia y fototerapia', en: 'Jaundice and phototherapy', pt: 'Icterícia e fototerapia' } },
+    { href: 'lactancia-canguro.html', t: { es: 'Agarre al pecho y método canguro', en: 'Breastfeeding latch and kangaroo care', pt: 'Pega na mama e método canguru' } },
+    { href: 'cuidados-piel-rn.html', t: { es: 'Piel, cráneo, cordón y eliminaciones', en: 'Skin, skull, cord and elimination', pt: 'Pele, crânio, cordão e eliminações' } }
   ];
   A.nav = function (el, actual) {
     if (!el) return;

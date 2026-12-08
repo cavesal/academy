@@ -20,6 +20,7 @@
     hc: 'https://historia.cavesal.app/',
     em: 'https://cavesal.app/cavesal-emergencias/full/',
     gyn: 'https://cavesal.app/cavesal-gyn/full/',
+    neo: 'https://tiny-steps-care-compass.lovable.app/',
     ia: 'https://ia.cavesal.app/chat.html'
   };
 
@@ -40,9 +41,9 @@
       busTit: 'Buscador común', busTxt: 'Busca a la vez en Historia Clínica, Emergencias y Calculadora.',
       bibTit: 'Biblioteca', bibTxt: 'Bibliografía completa de cada app, con enlaces a las fuentes.',
       artTit: 'Artículos científicos', artTxt: 'PubMed, Cochrane, Epistemonikos, LILACS y más, con guías oficiales.',
-      atlasTit: 'Atlas médico', atlasTxt: 'IOTA, O-RADS, MUSA, IETA, ILA, sectores vasculares del útero, acretismo (PAS) y hemorragia posparto quirúrgica (Ward, uréter, suturas compresivas, torniquete), SOP, Tanner y ecografía obstétrica (TN, biometría, cabeza, corazón, columna, pared y cordón), con esquemas propios, imágenes reales y clasificaciones.',
+      atlasTit: 'Atlas médico', atlasTxt: 'IOTA, O-RADS, MUSA, IETA, ILA, sectores vasculares del útero, acretismo (PAS) y hemorragia posparto quirúrgica (Ward, uréter, suturas compresivas, torniquete), SOP, Tanner y ecografía obstétrica (TN, biometría, cabeza, corazón, columna, pared y cordón), y neonatología (Apgar, Capurro, Ballard, Ortolani, ictericia, lactancia, piel del RN), con esquemas propios, imágenes reales y clasificaciones.',
       clasTit: 'Tablas y clasificaciones', clasTxt: 'Escalas y clasificaciones de consulta rápida, con su fuente.',
-      calc: 'Calculadora Prenatal', hc: 'Historia Clínica', em: 'Emergencias Obstétricas', gyn: 'CaVeSal® GYN',
+      calc: 'Calculadora Prenatal', hc: 'Historia Clínica', em: 'Emergencias Obstétricas', gyn: 'CaVeSal® GYN', neo: 'CaVeSal® Neonatal', navNE: 'Neonatal', neTit: 'Guías de Neonatal y Primera Infancia', neTxt: 'Atención del recién nacido, reanimación, ictericia, seguimiento, neurodesarrollo, vacunas y calculadora pediátrica, con sus fuentes.', neBajada: 'Las pestañas de la guía de CaVeSal® Neonatal y Primera Infancia. Contenido pendiente de revisión clínica.', origenNE: 'Copia fiel de la guía de CaVeSal® Neonatal y Primera Infancia.', bibNE: 'Bibliografía — Neonatal y Primera Infancia',
       hcBajada: 'Elegí un capítulo. El contenido es el mismo que el de la Historia Clínica, en el idioma seleccionado.',
       caTit: 'Guía de la Calculadora Prenatal', caTxt: 'Criterios, umbrales y conductas que usa la Calculadora, con su fuente.', caBajada: 'Las 8 áreas de la guía de la Calculadora Prenatal. Lo que ya está en la Historia Clínica se enlaza, no se repite.', origenCA: 'Copia fiel de la guía de la Calculadora Prenatal CaVeSal®.', bibCA: 'Bibliografía — Calculadora Prenatal',
       emBajada: 'Las 16 pestañas de la guía de Emergencias Obstétricas, con el color de cada código.',
@@ -96,9 +97,9 @@
       busTit: 'Shared search', busTxt: 'Search Clinical Record, Emergencies and Calculator at once.',
       bibTit: 'Library', bibTxt: 'Complete bibliography for each app, with links to sources.',
       artTit: 'Scientific articles', artTxt: 'PubMed, Cochrane, Epistemonikos, LILACS and more, plus official guidelines.',
-      atlasTit: 'Medical atlas', atlasTxt: 'IOTA, O-RADS, MUSA, IETA, AFI, uterine vascular sectors, placenta accreta (PAS) and surgical postpartum hemorrhage (Ward, ureter, compression sutures, tourniquet), PCOS, Tanner and obstetric ultrasound (NT, biometry, head, heart, spine, wall and cord), with our own drawings, real images and classifications.',
+      atlasTit: 'Medical atlas', atlasTxt: 'IOTA, O-RADS, MUSA, IETA, AFI, uterine vascular sectors, placenta accreta (PAS) and surgical postpartum hemorrhage (Ward, ureter, compression sutures, tourniquet), PCOS, Tanner and obstetric ultrasound (NT, biometry, head, heart, spine, wall and cord), and neonatology (Apgar, Capurro, Ballard, Ortolani, jaundice, breastfeeding, newborn skin), with our own drawings, real images and classifications.',
       clasTit: 'Tables and classifications', clasTxt: 'Quick-reference scores and classifications, with their source.',
-      calc: 'Prenatal Calculator', hc: 'Clinical Record', em: 'Obstetric Emergencies', gyn: 'CaVeSal® GYN',
+      calc: 'Prenatal Calculator', hc: 'Clinical Record', em: 'Obstetric Emergencies', gyn: 'CaVeSal® GYN', neo: 'CaVeSal® Neonatal', navNE: 'Neonatal', neTit: 'Neonatal and Early Childhood guides', neTxt: 'Newborn care, resuscitation, jaundice, follow-up, neurodevelopment, vaccines and pediatric calculator, with their sources.', neBajada: 'The tabs of the CaVeSal® Neonatal and Early Childhood guide. Content pending clinical review.', origenNE: 'Faithful copy of the CaVeSal® Neonatal and Early Childhood guide.', bibNE: 'Bibliography — Neonatal and Early Childhood',
       hcBajada: 'Choose a chapter. Content is the same as in the Clinical Record, in the selected language.',
       caTit: 'Prenatal Calculator guide', caTxt: 'Criteria, thresholds and management used by the Calculator, with their source.', caBajada: 'The 8 areas of the Prenatal Calculator guide. What is already in the Clinical Record is linked, not repeated.', origenCA: 'Faithful copy of the CaVeSal® Prenatal Calculator guide.', bibCA: 'Bibliography — Prenatal Calculator',
       emBajada: 'The 16 tabs of the Obstetric Emergencies guide, with each code\'s color.',
@@ -152,9 +153,9 @@
       busTit: 'Busca comum', busTxt: 'Busque ao mesmo tempo no Prontuário, em Emergências e na Calculadora.',
       bibTit: 'Biblioteca', bibTxt: 'Bibliografia completa de cada app, com links para as fontes.',
       artTit: 'Artigos científicos', artTxt: 'PubMed, Cochrane, Epistemonikos, LILACS e mais, com diretrizes oficiais.',
-      atlasTit: 'Atlas médico', atlasTxt: 'IOTA, O-RADS, MUSA, IETA, ILA, setores vasculares do útero, acretismo (PAS) e hemorragia pós-parto cirúrgica (Ward, ureter, suturas compressivas, torniquete), SOP, Tanner e ultrassom obstétrico (TN, biometria, cabeça, coração, coluna, parede e cordão), com esquemas próprios, imagens reais e classificações.',
+      atlasTit: 'Atlas médico', atlasTxt: 'IOTA, O-RADS, MUSA, IETA, ILA, setores vasculares do útero, acretismo (PAS) e hemorragia pós-parto cirúrgica (Ward, ureter, suturas compressivas, torniquete), SOP, Tanner e ultrassom obstétrico (TN, biometria, cabeça, coração, coluna, parede e cordão), e neonatologia (Apgar, Capurro, Ballard, Ortolani, icterícia, amamentação, pele do RN), com esquemas próprios, imagens reais e classificações.',
       clasTit: 'Tabelas e classificações', clasTxt: 'Escalas e classificações de consulta rápida, com sua fonte.',
-      calc: 'Calculadora Pré-natal', hc: 'Prontuário Clínico', em: 'Emergências Obstétricas', gyn: 'CaVeSal® GYN',
+      calc: 'Calculadora Pré-natal', hc: 'Prontuário Clínico', em: 'Emergências Obstétricas', gyn: 'CaVeSal® GYN', neo: 'CaVeSal® Neonatal', navNE: 'Neonatal', neTit: 'Guias de Neonatal e Primeira Infância', neTxt: 'Atenção ao recém-nascido, reanimação, icterícia, seguimento, neurodesenvolvimento, vacinas e calculadora pediátrica, com suas fontes.', neBajada: 'As abas do guia CaVeSal® Neonatal e Primeira Infância. Conteúdo pendente de revisão clínica.', origenNE: 'Cópia fiel do guia CaVeSal® Neonatal e Primeira Infância.', bibNE: 'Bibliografia — Neonatal e Primeira Infância',
       hcBajada: 'Escolha um capítulo. O conteúdo é o mesmo do Prontuário Clínico, no idioma selecionado.',
       caTit: 'Guia da Calculadora Pré-natal', caTxt: 'Critérios, limiares e condutas que a Calculadora usa, com sua fonte.', caBajada: 'As 8 áreas do guia da Calculadora Pré-natal. O que já está no Prontuário Clínico é linkado, não repetido.', origenCA: 'Cópia fiel do guia da Calculadora Pré-natal CaVeSal®.', bibCA: 'Bibliografia — Calculadora Pré-natal',
       emBajada: 'As 16 abas da guia de Emergências Obstétricas, com a cor de cada código.',
@@ -480,6 +481,7 @@
       case 'hc': return vistaHC(p);
       case 'emergencias': return vistaGuia('emergencias', p);
       case 'calculadora': return vistaGuia('calculadora', p);
+      case 'neonatal': return vistaGuia('neonatal', p);
       case 'buscar': return vistaBuscar(r.q);
       case 'biblioteca': return vistaBiblioteca(p);
       case 'articulos': return vistaArticulos(r.q);
@@ -534,7 +536,7 @@
   }
   function vistaInicio() {
     ultimaVista = '';
-    var c = (version && version.conteos) || {}; c.hc = c.hc || { capitulos: 4, guias: 187 }; c.emergencias = c.emergencias || { pestanas: 16, fichas: 193 }; c.calculadora = c.calculadora || { pestanas: 8, fichas: 40 };
+    var c = (version && version.conteos) || {}; c.hc = c.hc || { capitulos: 4, guias: 187 }; c.emergencias = c.emergencias || { pestanas: 16, fichas: 193 }; c.calculadora = c.calculadora || { pestanas: 8, fichas: 40 }; c.neonatal = c.neonatal || { pestanas: 18, fichas: 123 };
     var e = leerEstado(); var aviso = '';
     if (e && e.ok && e.plan === 'anual' && e.vence && Date.parse(e.vence) - Date.now() < 15 * 864e5) {
       aviso = '<div class="aviso-es">' + esc(t('avisoVence').replace('{f}', fecha(e.vence))) + ' <a href="' + GUMROAD + '" target="_blank" rel="noopener">' + esc(t('renovar')) + '</a></div>';
@@ -552,13 +554,14 @@
       tarjeta('#/hc', t('hcTit'), t('hcTxt'), c.hc.guias + ' ' + t('guias') + ' · ' + c.hc.capitulos + ' ' + t('capitulos') + ' · ES · EN · PT') +
       tarjeta('#/emergencias', t('emTit'), t('emTxt'), c.emergencias.fichas + ' ' + t('fichas') + ' · ' + c.emergencias.pestanas + ' ' + t('pestanas') + ' · ' + emLangs().join(' · ').toUpperCase(), ' tab-em c-rojo') +
       tarjeta('#/calculadora', t('caTit'), t('caTxt'), c.calculadora.fichas + ' ' + t('fichas') + ' · ' + c.calculadora.pestanas + ' ' + t('pestanas') + ' · ' + gLangs('calculadora').join(' · ').toUpperCase(), ' tab-em c-cian') +
+      tarjeta('#/neonatal', t('neTit'), t('neTxt'), c.neonatal.fichas + ' ' + t('fichas') + ' · ' + c.neonatal.pestanas + ' ' + t('pestanas') + ' · ' + gLangs('neonatal').join(' · ').toUpperCase(), ' tab-em c-rosa') +
       '</div>' +
       '<h2 class="seccion">' + esc(t('secHerr')) + '</h2><div class="grid">' +
       tarjeta('#/buscar', t('busTit'), t('busTxt')) +
       tarjeta('#/biblioteca', t('bibTit'), t('bibTxt')) +
       tarjeta('#/articulos', t('artTit'), t('artTxt'), 'PubMed · Cochrane · LILACS · OMS · FIGO · ISUOG') +
       tarjeta(manualURL(), t('tutTit'), t('tutTxt'), 'ES · EN · PT') +
-      tarjeta('atlas/', t('atlasTit'), t('atlasTxt'), 'IOTA · O-RADS · MUSA · IETA · ILA · PAS · HPP · SOP · Tanner · TN · Morfología · ES · EN · PT') +
+      tarjeta('atlas/', t('atlasTit'), t('atlasTxt'), 'IOTA · O-RADS · MUSA · IETA · ILA · PAS · HPP · SOP · Tanner · TN · Morfología · Neonatal · ES · EN · PT') +
       '</div>' +
       '<h2 class="seccion">' + esc(t('secProx')) + '</h2><div class="grid">' +
       tarjeta('', t('clasTit'), t('clasTxt'), '', ' prox') +
@@ -568,6 +571,7 @@
       '<a class="tarjeta" href="' + APPS.hc + '"><h3>' + esc(t('hc')) + '</h3><span class="meta">historia.cavesal.app</span></a>' +
       '<a class="tarjeta" href="' + APPS.em + '"><h3>' + esc(t('em')) + '</h3><span class="meta">cavesal.app/cavesal-emergencias</span></a>' +
       '<a class="tarjeta" href="' + APPS.gyn + '"><h3>' + esc(t('gyn')) + '</h3><span class="meta">cavesal.app/cavesal-gyn</span></a>' +
+      '<a class="tarjeta" href="' + APPS.neo + '"><h3>' + esc(t('neo')) + '</h3><span class="meta">' + esc(APPS.neo.replace(/^https:\/\//, '').replace(/\/$/, '')) + '</span></a>' +
       '<a class="tarjeta" href="' + APPS.ia + '"><h3>CaVeSal® IA</h3><span class="meta">ia.cavesal.app</span></a>' +
       '</div>';
     $('#f-hero').addEventListener('submit', function (ev) {
@@ -627,7 +631,8 @@
   /* ================= Emergencias y Calculadora ================= */
   var GUIAS = {
     emergencias: { css: 'emergencias.css', cls: 'emg-src', tit: 'emTit', baj: 'emBajada', origen: 'origenEM', app: APPS.em, color: null },
-    calculadora: { css: 'calculadora.css', cls: 'calc-src', tit: 'caTit', baj: 'caBajada', origen: 'origenCA', app: APPS.calc, color: 'cian' }
+    calculadora: { css: 'calculadora.css', cls: 'calc-src', tit: 'caTit', baj: 'caBajada', origen: 'origenCA', app: APPS.calc, color: 'cian' },
+    neonatal: { css: 'neonatal.css', cls: 'neo-src', tit: 'neTit', baj: 'neBajada', origen: 'origenNE', app: APPS.neo, color: 'rosa' }
   };
   function gLang(app) { return (version && version.archivos && version.archivos[app + '-' + lang + '.json']) ? lang : 'es'; }
   function gLangs(app) { return ['es', 'en', 'pt'].filter(function (l) { return l === 'es' || (version && version.archivos && version.archivos[app + '-' + l + '.json']); }); }
@@ -675,7 +680,7 @@
   function indice() {
     if (indices[lang]) return Promise.resolve(indices[lang]);
     var l = lang;
-    return Promise.all([cargar('hc-' + l + '.json'), cargar('emergencias-' + emLang() + '.json'), cargar('calculadora-' + gLang('calculadora') + '.json').catch(function () { return { grupos: [] }; })]).then(function (r) {
+    return Promise.all([cargar('hc-' + l + '.json'), cargar('emergencias-' + emLang() + '.json'), cargar('calculadora-' + gLang('calculadora') + '.json').catch(function () { return { grupos: [] }; }), cargar('neonatal-' + gLang('neonatal') + '.json').catch(function () { return { grupos: [] }; })]).then(function (r) {
       var items = [];
       r[0].capitulos.forEach(function (c) {
         c.guias.forEach(function (g) {
@@ -690,6 +695,11 @@
       r[2].grupos.forEach(function (gr) {
         gr.fichas.forEach(function (f) {
           items.push({ app: 'ca', titulo: f.titulo, grupo: gr.nombre, texto: f.texto || '', href: '#/calculadora/' + gr.id + '/' + f.id, nt: norm(f.titulo), nx: norm(f.texto), ng: norm(gr.nombre) });
+        });
+      });
+      r[3].grupos.forEach(function (gr) {
+        gr.fichas.forEach(function (f) {
+          items.push({ app: 'ne', titulo: f.titulo, grupo: gr.nombre, texto: f.texto || '', href: '#/neonatal/' + gr.id + '/' + f.id, nt: norm(f.titulo), nx: norm(f.texto), ng: norm(gr.nombre) });
         });
       });
       indices[l] = items; return items;
@@ -743,13 +753,13 @@
     ultimaVista = '';
     var q = qs.get('q') || '';
     var filtro = qs.get('f') || 'todo';
-    if (['todo', 'hc', 'em', 'ca'].indexOf(filtro) < 0) filtro = 'todo';
+    if (['todo', 'hc', 'em', 'ca', 'ne'].indexOf(filtro) < 0) filtro = 'todo';
     vista.innerHTML = migas([esc(t('buscar'))]) +
       '<div class="busca-fija"><form id="f-bus" role="search"><label class="sr" for="q">' + esc(t('buscar')) + '</label>' +
       '<input class="campo" id="q" type="search" value="' + esc(q) + '" placeholder="' + esc(t('busPh')) + '" autocomplete="off">' +
       '<button class="btn btn-teal" type="submit">' + esc(t('buscar')) + '</button></form>' +
       '<div class="filtros" role="group">' +
-      [['todo', t('todo')], ['hc', t('hc')], ['em', t('em')], ['ca', t('calc')]].map(function (f) {
+      [['todo', t('todo')], ['hc', t('hc')], ['em', t('em')], ['ca', t('calc')], ['ne', t('navNE')]].map(function (f) {
         return '<button type="button" class="filtro" data-f="' + f[0] + '" aria-pressed="' + (f[0] === filtro) + '">' + esc(f[1]) + '</button>';
       }).join('') + '</div></div><div id="res"></div>';
     var inp = $('#q');
@@ -769,7 +779,7 @@
           lim.map(function (x) {
             var it = x.it;
             return '<li class="resultado"><a href="' + it.href + '">' +
-              '<span class="chip' + (it.app === 'em' ? ' em' : it.app === 'ca' ? ' ca' : '') + '">' + esc(it.app === 'em' ? t('em') : it.app === 'ca' ? t('calc') : t('hc')) + '</span> ' +
+              '<span class="chip' + (it.app === 'em' ? ' em' : it.app === 'ca' ? ' ca' : it.app === 'ne' ? ' ne' : '') + '">' + esc(it.app === 'em' ? t('em') : it.app === 'ca' ? t('calc') : it.app === 'ne' ? t('navNE') : t('hc')) + '</span> ' +
               '<span class="chip es">' + esc(it.grupo) + '</span>' +
               '<h3>' + resaltar(it.titulo, x.terms) + '</h3><p>' + fragmento(it, x.terms) + '</p></a></li>';
           }).join('') + '</ol>';
@@ -794,7 +804,8 @@
     var B = {
       hc: { tit: 'bibHC', cls: 'hc-src', css: 'hc.css' },
       emergencias: { tit: 'bibEM', cls: 'emg-src', css: 'emergencias.css' },
-      calculadora: { tit: 'bibCA', cls: 'calc-src', css: 'calculadora.css' }
+      calculadora: { tit: 'bibCA', cls: 'calc-src', css: 'calculadora.css' },
+      neonatal: { tit: 'bibNE', cls: 'neo-src', css: 'neonatal.css' }
     };
     function bLangs(app) { return ['es', 'en', 'pt'].filter(function (l) { return l === 'es' || (version && version.archivos && version.archivos['biblio-' + app + '-' + l + '.json']); }); }
     if (!p[1]) {
@@ -802,7 +813,8 @@
       vista.innerHTML = migas([esc(t('bibTit'))]) + '<h1>' + esc(t('bibTit')) + '</h1><p class="bajada">' + esc(t('bibBajada')) + '</p><div class="grid">' +
         tarjeta('#/biblioteca/hc', t('bibHC'), t('hcTxt'), 'ES · EN · PT') +
         tarjeta('#/biblioteca/emergencias', t('bibEM'), t('emTxt'), bLangs('emergencias').join(' · ').toUpperCase(), ' tab-em c-rojo') +
-        tarjeta('#/biblioteca/calculadora', t('bibCA'), t('caTxt'), bLangs('calculadora').join(' · ').toUpperCase(), ' tab-em c-cian') + '</div>';
+        tarjeta('#/biblioteca/calculadora', t('bibCA'), t('caTxt'), bLangs('calculadora').join(' · ').toUpperCase(), ' tab-em c-cian') +
+        tarjeta('#/biblioteca/neonatal', t('bibNE'), t('neTxt'), bLangs('neonatal').join(' · ').toUpperCase(), ' tab-em c-rosa') + '</div>';
       window.scrollTo(0, 0); return;
     }
     var cfg = B[p[1]];

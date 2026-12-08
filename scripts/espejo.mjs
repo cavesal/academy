@@ -38,6 +38,11 @@ const FUENTES = {
     guias: { es: "guia-calculadora.html", en: "guia-calculadora-en.html", pt: "guia-calculadora-pt.html" },
     biblio: { es: "bibliografia-calculadora.html", en: "bibliografia-calculadora-en.html", pt: "bibliografia-calculadora-pt.html" },
   },
+  neonatal: {
+    base: "https://tiny-steps-care-compass.lovable.app/",
+    guias: { es: "guia.html", en: "guia-en.html", pt: "guia-pt.html" },
+    biblio: { es: "bibliografia.html", en: "bibliografia-en.html", pt: "bibliografia-pt.html" },
+  },
   gyn: {
     base: "https://cavesal.app/cavesal-gyn/",
     textos: "js/textos-es.js",
@@ -295,6 +300,28 @@ async function espejoCalculadora(hcGuias, emGuias) {
   return { guias, biblio, css };
 }
 
+/* ---------- Neonatal y Primera Infancia (NUEVO 2026-12-08) ---------- */
+/* Misma estructura que Emergencias/Calculadora (pestañas + fichas). Si Neonatal
+ * no responde, se omite sin romper el espejo de las demás apps. */
+async function espejoNeonatal() {
+  const f = FUENTES.neonatal;
+  const guias = {};
+  let estilos = "";
+  for (const [lang, archivo] of Object.entries(f.guias)) {
+    try {
+      guias[lang] = await guiaEmergencias(f.base + archivo, lang, "neonatal", { pestanas: 10, fichas: 60 });
+      if (lang === "es") estilos = parse(await bajar(f.base + archivo)).querySelectorAll("style").map((n) => n.text).join("\n");
+    } catch (e) {
+      if (lang === "es") throw e;
+      console.log(`Neonatal ${lang}: no disponible (${e.message}) — se omite`);
+    }
+  }
+  const biblio = await bibliografias(f, "neonatal");
+  const bEst = parse(await bajar(f.base + f.biblio.es)).querySelectorAll("style").map((n) => n.text).join("\n");
+  const css = await cssEncerrado(estilos + "\n" + bEst, ".neo-src");
+  return { guias, biblio, css };
+}
+
 /* ---------- escritura ---------- */
 function escribir(nombre, contenido) {
   const texto = typeof contenido === "string" ? contenido : JSON.stringify(contenido);
@@ -354,7 +381,7 @@ async function espejoGYN(hcGuia) {
   console.log("GYN:", fichas.length, "fichas");
   return fichas;
 }
-function indiceIA(lang, hcGuia, emGuia, calcGuia, gynFichas) {
+function indiceIA(lang, hcGuia, emGuia, calcGuia, gynFichas, neoGuia) {
   const fichas = [];
   if (hcGuia) {
     for (const c of hcGuia.capitulos) {
@@ -405,10 +432,26 @@ function indiceIA(lang, hcGuia, emGuia, calcGuia, gynFichas) {
       }
     }
   }
+  if (neoGuia) {
+    for (const gr of neoGuia.grupos) {
+      for (const f of gr.fichas) {
+        fichas.push({
+          id: "neonatal/" + gr.id + "/" + f.id,
+          app: "neonatal",
+          seccion: gr.nombre,
+          titulo: f.titulo,
+          texto: f.texto,
+          fuentes: f.fuentes || "",
+          academy: ACADEMY + "#/neonatal/" + gr.id + "/" + f.id,
+          guia: neoGuia.fuente + "#" + f.id,
+        });
+      }
+    }
+  }
   if (gynFichas) fichas.push(...gynFichas);
   return {
     idioma: lang,
-    descripcion: "Índice de las guías CaVeSal® (Historia Clínica, Emergencias, Calculadora prenatal y GYN) para uso de IA. Las fichas de GYN están en español en los tres idiomas. Texto plano por ficha, con fuentes y enlaces. Se regenera solo desde las guías publicadas; no editar a mano.",
+    descripcion: "Índice de las guías CaVeSal® (Historia Clínica, Emergencias, Calculadora prenatal, Neonatal y GYN) para uso de IA. Las fichas de GYN están en español en los tres idiomas. Texto plano por ficha, con fuentes y enlaces. Se regenera solo desde las guías publicadas; no editar a mano.",
     autor: "Dr. Carlos Vera Salerno · CaVeSal®",
     total: fichas.length,
     fichas,
@@ -454,6 +497,8 @@ const hc = await espejoHC();
 const em = await espejoEmergencias();
 const calc = await espejoCalculadora(hc.guias, em.guias);
 const gyn = await espejoGYN(hc.guias.es);
+let neo = null;
+try { neo = await espejoNeonatal(); } catch (e) { console.log("Neonatal: no disponible (" + e.message + ") — se omite"); }
 const archivos = {};
 for (const [l, d] of Object.entries(hc.guias)) archivos[`hc-${l}.json`] = escribir(`hc-${l}.json`, d);
 for (const [l, d] of Object.entries(hc.biblio)) archivos[`biblio-hc-${l}.json`] = escribir(`biblio-hc-${l}.json`, d);
@@ -464,9 +509,14 @@ archivos["emergencias.css"] = escribir("emergencias.css", em.css);
 for (const [l, d] of Object.entries(calc.guias)) archivos[`calculadora-${l}.json`] = escribir(`calculadora-${l}.json`, d);
 for (const [l, d] of Object.entries(calc.biblio)) archivos[`biblio-calculadora-${l}.json`] = escribir(`biblio-calculadora-${l}.json`, d);
 archivos["calculadora.css"] = escribir("calculadora.css", calc.css);
+if (neo) {
+  for (const [l, d] of Object.entries(neo.guias)) archivos[`neonatal-${l}.json`] = escribir(`neonatal-${l}.json`, d);
+  for (const [l, d] of Object.entries(neo.biblio)) archivos[`biblio-neonatal-${l}.json`] = escribir(`biblio-neonatal-${l}.json`, d);
+  archivos["neonatal.css"] = escribir("neonatal.css", neo.css);
+}
 for (const l of ["es", "en", "pt"]) {
   if (!hc.guias[l] && !em.guias[l] && !calc.guias[l]) continue;
-  const indice = indiceIA(l, hc.guias[l], em.guias[l], calc.guias[l], gyn);
+  const indice = indiceIA(l, hc.guias[l], em.guias[l], calc.guias[l], gyn, neo && neo.guias[l]);
   const nov = novedades(l, indice);
   archivos[`ia/indice-${l}.json`] = escribir(`ia/indice-${l}.json`, indice);
   if (nov) archivos[`ia/novedades-${l}.json`] = escribir(`ia/novedades-${l}.json`, nov);
@@ -481,6 +531,7 @@ const conteos = {
   calculadora: { pestanas: calc.guias.es.grupos.length, fichas: calc.guias.es.grupos.reduce((a, g) => a + g.fichas.length, 0) },
   gyn: { fichas: gyn.length },
 };
+if (neo) conteos.neonatal = { pestanas: neo.guias.es.grupos.length, fichas: neo.guias.es.grupos.reduce((a, g) => a + g.fichas.length, 0) };
 if (JSON.stringify(previo.archivos) !== JSON.stringify(archivos)) {
   const v = { version: hash(JSON.stringify(archivos)), actualizado: new Date().toISOString(), conteos, archivos };
   writeFileSync(vPath, JSON.stringify(v, null, 2));
