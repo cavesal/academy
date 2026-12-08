@@ -1,6 +1,6 @@
 {
-  "version": "4ae8ee771921",
-  "actualizado": "2026-12-07T22:21:35.422Z",
+  "version": "502fc3203025",
+  "actualizado": "2026-12-08T00:10:59.848Z",
   "conteos": {
     "hc": {
       "capitulos": 4,
@@ -16,6 +16,10 @@
     },
     "gyn": {
       "fichas": 32
+    },
+    "neonatal": {
+      "pestanas": 18,
+      "fichas": 123
     }
   },
   "archivos": {
@@ -40,8 +44,18 @@
     "biblio-calculadora-en.json": "66c01faf83a2",
     "biblio-calculadora-pt.json": "d226dece9899",
     "calculadora.css": "2fad2d74e710",
-    "ia/indice-es.json": "9550956bcce9",
-    "ia/indice-en.json": "834ce0d02d0d",
-    "ia/indice-pt.json": "e5bd7a50f91e"
+    "neonatal-es.json": "bde6d69f686b",
+    "neonatal-en.json": "f21d05529a07",
+    "neonatal-pt.json": "0878817f182e",
+    "biblio-neonatal-es.json": "75fb9e092ad0",
+    "biblio-neonatal-en.json": "09d135651b8d",
+    "biblio-neonatal-pt.json": "39205a243664",
+    "neonatal.css": "5ce32ab0bb92",
+    "ia/indice-es.json": "dc25f0148b1b",
+    "ia/novedades-es.json": "50c39c6bd1ad",
+    "ia/indice-en.json": "21d84205189a",
+    "ia/novedades-en.json": "d2878d48132b",
+    "ia/indice-pt.json": "8803829d7a34",
+    "ia/novedades-pt.json": "9cdddb8c0414"
   }
 }
