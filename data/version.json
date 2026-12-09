@@ -1,6 +1,6 @@
 {
-  "version": "502fc3203025",
-  "actualizado": "2026-12-08T00:10:59.848Z",
+  "version": "29d9db396fd7",
+  "actualizado": "2026-12-09T23:49:32.301Z",
   "conteos": {
     "hc": {
       "capitulos": 4,
@@ -52,10 +52,7 @@
     "biblio-neonatal-pt.json": "39205a243664",
     "neonatal.css": "5ce32ab0bb92",
     "ia/indice-es.json": "dc25f0148b1b",
-    "ia/novedades-es.json": "50c39c6bd1ad",
     "ia/indice-en.json": "21d84205189a",
-    "ia/novedades-en.json": "d2878d48132b",
-    "ia/indice-pt.json": "8803829d7a34",
-    "ia/novedades-pt.json": "9cdddb8c0414"
+    "ia/indice-pt.json": "8803829d7a34"
   }
 }
