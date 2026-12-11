@@ -1,10 +1,10 @@
 {
-  "version": "29d9db396fd7",
-  "actualizado": "2026-12-09T23:49:32.301Z",
+  "version": "2e08dc106637",
+  "actualizado": "2026-12-11T02:13:58.791Z",
   "conteos": {
     "hc": {
       "capitulos": 4,
-      "guias": 215
+      "guias": 217
     },
     "emergencias": {
       "pestanas": 16,
@@ -23,15 +23,15 @@
     }
   },
   "archivos": {
-    "hc-es.json": "ecfea52b9e8d",
-    "hc-en.json": "23484b210eff",
-    "hc-pt.json": "74ff585946ac",
-    "biblio-hc-es.json": "5beac45d752f",
-    "biblio-hc-en.json": "8120a570db85",
-    "biblio-hc-pt.json": "13d2a2d68f44",
+    "hc-es.json": "dbc60a4d0571",
+    "hc-en.json": "75432b8052ab",
+    "hc-pt.json": "29118af69c0d",
+    "biblio-hc-es.json": "94f822573fc0",
+    "biblio-hc-en.json": "800619ecd16d",
+    "biblio-hc-pt.json": "721029b314f8",
     "hc.css": "957321724d34",
     "emergencias-es.json": "75084651813b",
-    "emergencias-en.json": "6ba3c036b890",
+    "emergencias-en.json": "2596df498435",
     "emergencias-pt.json": "15dbe7ead86d",
     "biblio-emergencias-es.json": "394b5b9b1f67",
     "biblio-emergencias-en.json": "f5f8a453005a",
@@ -51,8 +51,11 @@
     "biblio-neonatal-en.json": "09d135651b8d",
     "biblio-neonatal-pt.json": "39205a243664",
     "neonatal.css": "5ce32ab0bb92",
-    "ia/indice-es.json": "dc25f0148b1b",
-    "ia/indice-en.json": "21d84205189a",
-    "ia/indice-pt.json": "8803829d7a34"
+    "ia/indice-es.json": "68b46c840df7",
+    "ia/novedades-es.json": "4cfa8b83cd20",
+    "ia/indice-en.json": "5b671d15d561",
+    "ia/novedades-en.json": "68d62173a941",
+    "ia/indice-pt.json": "ef6698e4edf1",
+    "ia/novedades-pt.json": "e37d3eb2d80e"
   }
 }
