@@ -16,6 +16,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
+import { preserveReviewedNeonatal } from "./neonatal-reviewed.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "data");
@@ -306,10 +307,16 @@ async function espejoCalculadora(hcGuias, emGuias) {
 async function espejoNeonatal() {
   const f = FUENTES.neonatal;
   const guias = {};
+  const retained = new Set();
   let estilos = "";
   for (const [lang, archivo] of Object.entries(f.guias)) {
     try {
       guias[lang] = await guiaEmergencias(f.base + archivo, lang, "neonatal", { pestanas: 10, fichas: 60 });
+      const previousPath = join(DATA, `neonatal-${lang}.json`);
+      const previous = existsSync(previousPath) ? JSON.parse(readFileSync(previousPath, "utf8")) : null;
+      const checked = preserveReviewedNeonatal(guias[lang], previous);
+      guias[lang] = checked.data;
+      if (checked.retained) retained.add(lang);
       if (lang === "es") estilos = parse(await bajar(f.base + archivo)).querySelectorAll("style").map((n) => n.text).join("\n");
     } catch (e) {
       if (lang === "es") throw e;
@@ -317,6 +324,11 @@ async function espejoNeonatal() {
     }
   }
   const biblio = await bibliografias(f, "neonatal");
+  for (const lang of retained) {
+    const previousPath = join(DATA, `biblio-neonatal-${lang}.json`);
+    if (existsSync(previousPath)) biblio[lang] = JSON.parse(readFileSync(previousPath, "utf8"));
+    console.log(`Neonatal ${lang}: se conserva el tamizaje revisado hasta que se publique en origen`);
+  }
   const bEst = parse(await bajar(f.base + f.biblio.es)).querySelectorAll("style").map((n) => n.text).join("\n");
   const css = await cssEncerrado(estilos + "\n" + bEst, ".neo-src");
   return { guias, biblio, css };

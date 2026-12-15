@@ -1,6 +1,6 @@
 {
-  "version": "850a46be729d",
-  "actualizado": "2026-12-13T00:48:10.970Z",
+  "version": "320f0176e056",
+  "actualizado": "2026-12-15T04:05:00.000Z",
   "conteos": {
     "hc": {
       "capitulos": 4,
@@ -19,7 +19,7 @@
     },
     "neonatal": {
       "pestanas": 22,
-      "fichas": 131
+      "fichas": 142
     }
   },
   "archivos": {
@@ -44,15 +44,15 @@
     "biblio-calculadora-en.json": "66c01faf83a2",
     "biblio-calculadora-pt.json": "d226dece9899",
     "calculadora.css": "2fad2d74e710",
-    "neonatal-es.json": "bed9322acaf1",
-    "neonatal-en.json": "20d900831413",
-    "neonatal-pt.json": "cba8fe5b0cd3",
-    "biblio-neonatal-es.json": "b2ac9692b4f7",
-    "biblio-neonatal-en.json": "0f222a402b9a",
-    "biblio-neonatal-pt.json": "c644f8a42786",
+    "neonatal-es.json": "8ba0a758a5d6",
+    "neonatal-en.json": "4cfe5b7dd295",
+    "neonatal-pt.json": "743f7f967e34",
+    "biblio-neonatal-es.json": "c7e71682563a",
+    "biblio-neonatal-en.json": "6086b5fba5ed",
+    "biblio-neonatal-pt.json": "cdabd66fbaba",
     "neonatal.css": "5ce32ab0bb92",
-    "ia/indice-es.json": "6621cba14992",
-    "ia/indice-en.json": "120ec0851f02",
-    "ia/indice-pt.json": "9e01337e359c"
+    "ia/indice-es.json": "c9e0d5b5f7be",
+    "ia/indice-en.json": "a15ecd1097c8",
+    "ia/indice-pt.json": "789894343c0d"
   }
 }
