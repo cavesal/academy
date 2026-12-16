@@ -1,10 +1,10 @@
 {
-  "version": "a5e7b2ca6f21",
-  "actualizado": "2026-12-15T05:58:04.510Z",
+  "version": "bdae153b159f",
+  "actualizado": "2026-12-16T04:01:21.547Z",
   "conteos": {
     "hc": {
       "capitulos": 4,
-      "guias": 217
+      "guias": 218
     },
     "emergencias": {
       "pestanas": 16,
@@ -23,12 +23,12 @@
     }
   },
   "archivos": {
-    "hc-es.json": "dbc60a4d0571",
-    "hc-en.json": "75432b8052ab",
-    "hc-pt.json": "29118af69c0d",
-    "biblio-hc-es.json": "94f822573fc0",
-    "biblio-hc-en.json": "800619ecd16d",
-    "biblio-hc-pt.json": "721029b314f8",
+    "hc-es.json": "2ff2bf209a58",
+    "hc-en.json": "100bf3e9f297",
+    "hc-pt.json": "7afbd8b552cd",
+    "biblio-hc-es.json": "b721531b5f3f",
+    "biblio-hc-en.json": "4e7a7eebb21b",
+    "biblio-hc-pt.json": "13e497d10129",
     "hc.css": "957321724d34",
     "emergencias-es.json": "75084651813b",
     "emergencias-en.json": "2596df498435",
@@ -44,18 +44,18 @@
     "biblio-calculadora-en.json": "66c01faf83a2",
     "biblio-calculadora-pt.json": "d226dece9899",
     "calculadora.css": "2fad2d74e710",
-    "neonatal-es.json": "e36418ee8598",
-    "neonatal-en.json": "6778f57e0f78",
-    "neonatal-pt.json": "a77a7822c817",
+    "neonatal-es.json": "ae6a23df9c29",
+    "neonatal-en.json": "3f72c4686488",
+    "neonatal-pt.json": "da1aab866e3e",
     "biblio-neonatal-es.json": "2e0fb4e32d4f",
     "biblio-neonatal-en.json": "0216bdd87fcb",
     "biblio-neonatal-pt.json": "7a7691a5e23f",
     "neonatal.css": "5ce32ab0bb92",
-    "ia/indice-es.json": "e819920401d3",
-    "ia/novedades-es.json": "7887c7d780ed",
-    "ia/indice-en.json": "53cc6605ed29",
-    "ia/novedades-en.json": "050be9569cdd",
-    "ia/indice-pt.json": "3d86c9e4f061",
-    "ia/novedades-pt.json": "dd35d860c930"
+    "ia/indice-es.json": "97cea6238a17",
+    "ia/novedades-es.json": "8f3a71d2446f",
+    "ia/indice-en.json": "f79f1a3a404e",
+    "ia/novedades-en.json": "eec34f0710d3",
+    "ia/indice-pt.json": "0eba9dd6496c",
+    "ia/novedades-pt.json": "3dbde90c1901"
   }
 }
