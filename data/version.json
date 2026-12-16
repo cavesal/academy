@@ -1,6 +1,6 @@
 {
-  "version": "bdae153b159f",
-  "actualizado": "2026-12-16T04:01:21.547Z",
+  "version": "0cd3fe084f0b",
+  "actualizado": "2026-12-16T16:05:53.230Z",
   "conteos": {
     "hc": {
       "capitulos": 4,
@@ -15,20 +15,20 @@
       "fichas": 54
     },
     "gyn": {
-      "fichas": 32
+      "fichas": 33
     },
     "neonatal": {
       "pestanas": 22,
-      "fichas": 142
+      "fichas": 143
     }
   },
   "archivos": {
-    "hc-es.json": "2ff2bf209a58",
-    "hc-en.json": "100bf3e9f297",
-    "hc-pt.json": "7afbd8b552cd",
-    "biblio-hc-es.json": "b721531b5f3f",
-    "biblio-hc-en.json": "4e7a7eebb21b",
-    "biblio-hc-pt.json": "13e497d10129",
+    "hc-es.json": "f4f0fe011e0a",
+    "hc-en.json": "c19e96088d5e",
+    "hc-pt.json": "a37f4be30bbc",
+    "biblio-hc-es.json": "eb2aaa781a33",
+    "biblio-hc-en.json": "559f425dbf2f",
+    "biblio-hc-pt.json": "ab9e76e0dd91",
     "hc.css": "957321724d34",
     "emergencias-es.json": "75084651813b",
     "emergencias-en.json": "2596df498435",
@@ -44,18 +44,18 @@
     "biblio-calculadora-en.json": "66c01faf83a2",
     "biblio-calculadora-pt.json": "d226dece9899",
     "calculadora.css": "2fad2d74e710",
-    "neonatal-es.json": "ae6a23df9c29",
-    "neonatal-en.json": "3f72c4686488",
-    "neonatal-pt.json": "da1aab866e3e",
+    "neonatal-es.json": "ea6963f27f6c",
+    "neonatal-en.json": "0f1cb8ce4d96",
+    "neonatal-pt.json": "0356a5cfe9e6",
     "biblio-neonatal-es.json": "2e0fb4e32d4f",
     "biblio-neonatal-en.json": "0216bdd87fcb",
     "biblio-neonatal-pt.json": "7a7691a5e23f",
     "neonatal.css": "5ce32ab0bb92",
-    "ia/indice-es.json": "97cea6238a17",
-    "ia/novedades-es.json": "8f3a71d2446f",
-    "ia/indice-en.json": "f79f1a3a404e",
-    "ia/novedades-en.json": "eec34f0710d3",
-    "ia/indice-pt.json": "0eba9dd6496c",
-    "ia/novedades-pt.json": "3dbde90c1901"
+    "ia/indice-es.json": "9a854e115bfa",
+    "ia/novedades-es.json": "0051fa08b48f",
+    "ia/indice-en.json": "b8cc20604d67",
+    "ia/novedades-en.json": "05ace221f488",
+    "ia/indice-pt.json": "d89d8b7e3917",
+    "ia/novedades-pt.json": "92b5d2e8f564"
   }
 }

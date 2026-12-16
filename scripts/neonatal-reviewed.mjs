@@ -1,5 +1,5 @@
 // Keep the reviewed screening content until the published source catches up.
-const reviewedCard = "neurodesarrollo-herramientas-externas";
+const reviewedCard = "neurodesarrollo-plantilla-cdc";
 const protectedGroups = new Set(["neurodesarrollo", "calculadora-pediatrica"]);
 export function preserveReviewedNeonatal(incoming, previous) {
   const reviewed = (data) => data?.grupos?.some((g) => g.fichas.some((f) => f.id === reviewedCard));

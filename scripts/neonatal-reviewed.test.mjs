@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { preserveReviewedNeonatal } from "./neonatal-reviewed.mjs";
 const group = (id, cards) => ({ id, fichas: cards.map(id => ({ id })) });
-const previous = { grupos: [group("neurodesarrollo", ["neurodesarrollo-herramientas-externas"]), group("calculadora-pediatrica", ["reviewed"]), group("atencion", ["old"])] };
+const previous = { grupos: [group("neurodesarrollo", ["neurodesarrollo-plantilla-cdc"]), group("calculadora-pediatrica", ["reviewed"]), group("atencion", ["old"])] };
 const incoming = { grupos: [group("neurodesarrollo", ["old"]), group("calculadora-pediatrica", ["old"]), group("atencion", ["new"])] };
 test("an older source cannot restore licensed screening claims", () => {
   const result = preserveReviewedNeonatal(incoming, previous);
@@ -15,4 +15,10 @@ test("a reviewed published source is imported normally", () => {
 });
 test("a first import remains possible", () => {
   assert.deepEqual(preserveReviewedNeonatal(incoming, null), { data: incoming, retained: false });
+});
+test("a source without the CDC template card cannot replace the reviewed groups", () => {
+  const partial = { grupos: [group("neurodesarrollo", ["neurodesarrollo-herramientas-externas"]), group("calculadora-pediatrica", ["old"]), group("atencion", ["new"])] };
+  const result = preserveReviewedNeonatal(partial, previous);
+  assert.equal(result.retained, true);
+  assert.deepEqual(result.data.grupos[0], previous.grupos[0]);
 });
