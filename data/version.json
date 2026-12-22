@@ -1,6 +1,6 @@
 {
-  "version": "a20029e92154",
-  "actualizado": "2026-12-16T19:14:14.090Z",
+  "version": "b00f1e809532",
+  "actualizado": "2026-12-22T16:24:08.023Z",
   "conteos": {
     "hc": {
       "capitulos": 4,
@@ -23,12 +23,12 @@
     }
   },
   "archivos": {
-    "hc-es.json": "f4f0fe011e0a",
-    "hc-en.json": "c19e96088d5e",
-    "hc-pt.json": "a37f4be30bbc",
-    "biblio-hc-es.json": "eb2aaa781a33",
-    "biblio-hc-en.json": "559f425dbf2f",
-    "biblio-hc-pt.json": "ab9e76e0dd91",
+    "hc-es.json": "afe246f9783d",
+    "hc-en.json": "2e409d13422f",
+    "hc-pt.json": "2e9ac959340d",
+    "biblio-hc-es.json": "1a63d374097c",
+    "biblio-hc-en.json": "584f7c358307",
+    "biblio-hc-pt.json": "09417d1abd49",
     "hc.css": "957321724d34",
     "emergencias-es.json": "75084651813b",
     "emergencias-en.json": "2596df498435",
@@ -51,8 +51,11 @@
     "biblio-neonatal-en.json": "0216bdd87fcb",
     "biblio-neonatal-pt.json": "7a7691a5e23f",
     "neonatal.css": "5ce32ab0bb92",
-    "ia/indice-es.json": "9a854e115bfa",
-    "ia/indice-en.json": "b8cc20604d67",
-    "ia/indice-pt.json": "d89d8b7e3917"
+    "ia/indice-es.json": "fea800f17fa4",
+    "ia/novedades-es.json": "d1a654e5703d",
+    "ia/indice-en.json": "96854f4f7981",
+    "ia/novedades-en.json": "4019244d3a6c",
+    "ia/indice-pt.json": "008c064b1eb6",
+    "ia/novedades-pt.json": "ade153646019"
   }
 }
