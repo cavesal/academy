@@ -1,6 +1,6 @@
 {
-  "version": "4e10a25d2f0a",
-  "actualizado": "2026-12-29T16:54:05.722Z",
+  "version": "75dabb6b4928",
+  "actualizado": "2026-12-30T16:44:23.951Z",
   "conteos": {
     "hc": {
       "capitulos": 4,
@@ -30,12 +30,12 @@
     "biblio-hc-en.json": "204dbc084ddd",
     "biblio-hc-pt.json": "04eb077dd8fa",
     "hc.css": "957321724d34",
-    "emergencias-es.json": "75084651813b",
-    "emergencias-en.json": "2596df498435",
-    "emergencias-pt.json": "15dbe7ead86d",
-    "biblio-emergencias-es.json": "394b5b9b1f67",
-    "biblio-emergencias-en.json": "f5f8a453005a",
-    "biblio-emergencias-pt.json": "5ec3d592cc23",
+    "emergencias-es.json": "a4e7a28355b8",
+    "emergencias-en.json": "af97f0b61242",
+    "emergencias-pt.json": "775cc2285487",
+    "biblio-emergencias-es.json": "2ce9f441db56",
+    "biblio-emergencias-en.json": "2d1e4c467acb",
+    "biblio-emergencias-pt.json": "ab25339e0ed7",
     "emergencias.css": "bbeef078769a",
     "calculadora-es.json": "13a646db536f",
     "calculadora-en.json": "9df9f38d1c8f",
@@ -51,11 +51,11 @@
     "biblio-neonatal-en.json": "0216bdd87fcb",
     "biblio-neonatal-pt.json": "7a7691a5e23f",
     "neonatal.css": "5ce32ab0bb92",
-    "ia/indice-es.json": "5dbceb866a39",
-    "ia/novedades-es.json": "789c7e2d395e",
-    "ia/indice-en.json": "d9898e65efbc",
-    "ia/novedades-en.json": "78cbcc7bc4ee",
-    "ia/indice-pt.json": "3875256f35f2",
-    "ia/novedades-pt.json": "dc93e72aed56"
+    "ia/indice-es.json": "96751526adf0",
+    "ia/novedades-es.json": "5434edf8b93c",
+    "ia/indice-en.json": "e1e3e67760d3",
+    "ia/novedades-en.json": "335998884d62",
+    "ia/indice-pt.json": "3b96a2673a72",
+    "ia/novedades-pt.json": "9c70269a3122"
   }
 }
